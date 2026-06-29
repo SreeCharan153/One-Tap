@@ -1,0 +1,9 @@
+<resources>
+  <color name="onetap_widget_background">#FFFFFF</color>
+  <color name="onetap_widget_surface">#F5F4F0</color>
+  <color name="onetap_widget_text">#29261F</color>
+  <color name="onetap_widget_muted">#6A665D</color>
+  <color name="onetap_primary">#A87900</color>
+  <color name="onetap_primary_ink">#FFFFFF</color>
+  <color name="onetap_savings">#248153</color>
+</resources>

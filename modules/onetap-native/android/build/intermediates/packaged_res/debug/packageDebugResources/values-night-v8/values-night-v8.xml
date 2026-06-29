@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="onetap_primary">#D7A928</color>
+    <color name="onetap_primary_ink">#241D08</color>
+    <color name="onetap_savings">#61B987</color>
+    <color name="onetap_widget_background">#1A1A1A</color>
+    <color name="onetap_widget_muted">#AAA79E</color>
+    <color name="onetap_widget_surface">#302F29</color>
+    <color name="onetap_widget_text">#F5F3ED</color>
+</resources>

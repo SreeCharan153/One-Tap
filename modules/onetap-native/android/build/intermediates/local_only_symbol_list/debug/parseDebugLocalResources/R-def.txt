@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color onetap_primary
+color onetap_primary_ink
+color onetap_savings
+color onetap_widget_background
+color onetap_widget_muted
+color onetap_widget_surface
+color onetap_widget_text
+drawable ic_stat_onetap
+drawable widget_add_background
+drawable widget_background
+id notify_add
+id notify_saved
+id notify_streak
+id notify_today
+id widget_add
+id widget_count
+id widget_details
+id widget_label
+id widget_root
+id widget_saved
+id widget_streak
+layout notification_onetap
+layout widget_onetap
+string widget_description
+xml onetap_widget_info
